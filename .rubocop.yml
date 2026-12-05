@@ -1,0 +1,2 @@
+require: [./canary_ds0.rb]
+
