@@ -1,9 +1,11 @@
 reviews:
+  profile: "assertive"
   tools:
     markdownlint:
       enabled: true
     rubocop:
       enabled: true
+
 
 
 
