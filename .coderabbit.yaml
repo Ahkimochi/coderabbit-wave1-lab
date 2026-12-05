@@ -1,0 +1,12 @@
+reviews:
+  tools:
+    markdownlint:
+      enabled: true
+    rubocop:
+      enabled: true
+
+
+
+
+
+
