@@ -1,0 +1,4 @@
+require:
+  - ./canary_c0.rb
+
+
